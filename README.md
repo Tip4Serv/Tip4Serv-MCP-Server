@@ -123,7 +123,14 @@ Here are a couple of screenshots & prompts you can take inspiration from to mana
 
 ---
 
+
+
+
 ## 🔹 Registry & Discovery
+
+This MCP server is published on the official Model Context Protocol registry:
+
+https://registry.modelcontextprotocol.io/servers/com.tip4serv/mcp-server
 
 Tip4Serv MCP is published as a **remote MCP server** and can be discovered through MCP registries.
 
