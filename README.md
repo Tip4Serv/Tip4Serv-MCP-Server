@@ -137,5 +137,5 @@ Tip4Serv MCP is published as a **remote MCP server** and can be discovered throu
 
 For technical questions, reach out to us:
 
-- 💬 Discord: https://tip4serv.com/discord
+- 💬 Discord: **https://tip4serv.com/discord**
 - 📧 Email: **contact@tip4serv.com**
