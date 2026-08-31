@@ -377,7 +377,7 @@ Tip4Serv also provides an open-source **Next.js e-commerce storefront starter** 
 
 ### Duster — Tip4Serv Next.js Storefront
 
-https://github.com/Tip4Serv/tip4serv-nextjs-storefront
+https://github.com/Tip4Serv/nextjs-ecommerce-storefront-tip4serv
 
 Use Duster as a starting point, customize the frontend yourself or use an AI coding assistant to redesign it while Tip4Serv handles the commerce infrastructure.
 
