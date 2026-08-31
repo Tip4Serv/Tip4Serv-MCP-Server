@@ -163,12 +163,12 @@ Ask your AI assistant:
 
 ---
 
-## Create a Gift Card
+## Create a Coupon Code
 
 Ask:
 
 ```text
-"Create a gift card."
+"Create a 50$ coupon code."
 ```
 
 ![Create a giftcard](https://tip4serv.gitbook.io/tip4serv-api/~gitbook/image?url=https%3A%2F%2F2041233550-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252FBNeojEBzYfoVjtrs89cG%252Fuploads%252FngvrYMvFPmjG3G03gwiC%252FChatGPT_QZAHehOJOH.png%3Falt%3Dmedia%26token%3D9df36265-bb14-4f14-ad1c-4375d331a243\&width=768\&dpr=1\&quality=100\&sign=ebe56b6\&sv=2)
