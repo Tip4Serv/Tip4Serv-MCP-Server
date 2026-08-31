@@ -445,7 +445,7 @@ It helps other developers, store owners and MCP users discover the project.
 Need help connecting Tip4Serv MCP?
 
 * 💬 **Discord:** https://tip4serv.com/discord
-* 📧 **Email:** [contact@tip4serv.com](mailto:contact@tip4serv.com)
+* 📧 **Support:** https://tip4serv.com/contact
 * 🌐 **Website:** https://tip4serv.com
 * 📚 **API Documentation:** https://tip4serv.gitbook.io/tip4serv-api
 
