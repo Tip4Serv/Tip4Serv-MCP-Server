@@ -18,7 +18,7 @@ No local server to install. No API integration to build.
 🌐 **[Tip4Serv](https://tip4serv.com)**
 📚 **[Tip4Serv API Documentation](https://tip4serv.gitbook.io/tip4serv-api)**
 🔌 **[MCP Endpoint](https://mcp.tip4serv.com)**
-📦 **[Official MCP Registry](https://registry.modelcontextprotocol.io/servers/com.tip4serv/mcp-server)**
+📦 **Official MCP Registry:** `com.tip4serv/mcp-server`
 
 ---
 
@@ -395,9 +395,11 @@ Tip4Serv → Commerce Infrastructure
 
 # 📦 Official MCP Registry
 
-Tip4Serv MCP is published on the **official Model Context Protocol Registry**:
+Tip4Serv MCP is published on the **Official Model Context Protocol Registry**.
 
-### https://registry.modelcontextprotocol.io/servers/com.tip4serv/mcp-server
+**Registry ID:** `com.tip4serv/mcp-server`
+
+👉 **[Official MCP Registry](https://registry.modelcontextprotocol.io/)**
 
 Tip4Serv is provided as a **remote MCP server**:
 
@@ -407,6 +409,12 @@ Tip4Serv is provided as a **remote MCP server**:
 * ✅ OAuth 2.0 authentication
 * ✅ Permission-based authorization
 * ✅ Compatible with supported remote MCP clients
+
+### MCP Endpoint
+
+```text
+https://mcp.tip4serv.com
+```
 
 ---
 
