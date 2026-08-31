@@ -337,7 +337,7 @@ Tip4Serv can be integrated in different ways depending on what you're building.
 
 Manage your store manually through the Tip4Serv interface.
 
-👉 https://tip4serv.com
+👉 https://tip4serv.com/login
 
 ## 🔌 API
 
